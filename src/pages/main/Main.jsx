@@ -51,6 +51,10 @@ export default function Main({ children, type = "default" }) {
     { name: "Guest Book", path: "/guestbook", icon: "/icons/credits.webp" },
   ];
 
+  // using these for the tab changing left/right
+  const [tabOffset, setTabOffset] = useState(0);
+  const visibleTabs = 8;
+
   const selectedTab = location.pathname;
 
   const current = tabs.find((t) => t.path === selectedTab) || tabs[0];
@@ -320,7 +324,7 @@ export default function Main({ children, type = "default" }) {
 
           <div className="box-wrapper">
             <div className="tabs">
-              {tabs.slice(0, 8).map((tab) => (
+              {tabs.slice(tabOffset, tabOffset + visibleTabs).map((tab) => (
                 <Link
                   key={tab.path}
                   to={tab.path}
@@ -335,22 +339,26 @@ export default function Main({ children, type = "default" }) {
               ))}
               <div className="tab-group">
                 <div
-                  className="tab-arrow disabled"
+                  className={`tab-arrow ${tabOffset === 0 ? "disabled" : ""}`}
                   onClick={() => {
-                    console.log("left code");
-                    SoundPlayer("clickxp_r", 0.6, "mp3");
+                    if (tabOffset > 0) {
+                      setTabOffset((prev) => prev - 1);
+                      SoundPlayer("clickxp_r", 0.6, "mp3");
+                    }
                   }}
                 >
-                  <img className="icon" src={"/icons/backward.png"} />
+                  <img className="icon" src="/icons/backward.png" />
                 </div>
                 <div
-                  className="tab-arrow disabled"
+                  className={`tab-arrow ${tabOffset >= tabs.length - visibleTabs ? "disabled" : ""}`}
                   onClick={() => {
-                    console.log("right code");
-                    SoundPlayer("clickxp_r", 0.6, "mp3");
+                    if (tabOffset < tabs.length - visibleTabs) {
+                      setTabOffset((prev) => prev + 1);
+                      SoundPlayer("clickxp_r", 0.6, "mp3");
+                    }
                   }}
                 >
-                  <img className="icon" src={"/icons/forward.png"} />
+                  <img className="icon" src="/icons/forward.png" />
                 </div>
               </div>
             </div>

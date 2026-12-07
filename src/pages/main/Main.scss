@@ -533,6 +533,13 @@ body {
   left: 2rem;
   display: flex;
   gap: 0.5rem;
+  .tab-group {
+    position: absolute;
+    column-gap: 0.5rem;
+    // this is bad, dont do this, but i cant figure out how to get it to stay in that position when the tabs change :(...
+    padding-left: 64rem;
+  }
+
   @media (max-width: 768px) {
     display: none;
   }
