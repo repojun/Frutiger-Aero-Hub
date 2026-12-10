@@ -41,14 +41,14 @@ export default function Main({ children, type = "default" }) {
 
   // tabs to handle the link changes, can see further in app.jsx, better for SEO
   const tabs = [
-    { name: "Home", path: "/", icon: "/icons/globe.webp" },
-    { name: "About", path: "/about", icon: "/icons/information.webp" },
-    { name: "Resources", path: "/resources", icon: "/icons/globe2.webp" },
-    { name: "Discover", path: "/discover", icon: "/icons/search.webp" },
-    { name: "Weather", path: "/weather", icon: "/icons/weather.webp" },
-    { name: "MSN", path: "/msn", icon: "/icons/msnGrey.webp" },
-    { name: "Mini Apps", path: "/apps", icon: "/icons/msnGrey.webp" },
-    { name: "Guest Book", path: "/guestbook", icon: "/icons/credits.webp" },
+    { name: "Home", path: "/", icon: "/icons/globe.png" },
+    { name: "About", path: "/about", icon: "/icons/information.png" },
+    { name: "Resources", path: "/resources", icon: "/icons/globe2.png" },
+    { name: "Discover", path: "/discover", icon: "/icons/search.png" },
+    { name: "Weather", path: "/weather", icon: "/icons/weather.png" },
+    { name: "FSN", path: "/msn", icon: "/icons/msnGrey.png" },
+    { name: "Mini Apps", path: "/apps", icon: "/icons/msnGrey.png" },
+    { name: "Guest Book", path: "/guestbook", icon: "/icons/wallpaper.png" },
   ];
 
   // using these for the tab changing left/right
@@ -61,27 +61,27 @@ export default function Main({ children, type = "default" }) {
 
   const musicArray = useMemo(
     () => [
-      { id: 1, musicFile: "/", icon: "/icons/off.webp", label: "Mute", volume: 0 },
-      { id: 6, musicFile: "/music/sunburst.mp3", icon: "/icons/musica.webp", label: "sunburst", volume: 0.1 },
-      { id: 7, musicFile: "/music/euphoria.mp3", icon: "/icons/musica.webp", label: "euphoria", volume: 0.1 },
-      { id: 8, musicFile: "/music/波.mp3", icon: "/icons/musica.webp", label: "波", volume: 0.1 },
-      { id: 9, musicFile: "/music/zetta.mp3", icon: "/icons/musica.webp", label: "zetta", volume: 0.1 },
-      { id: 10, musicFile: "/music/unknown.mp3", icon: "/icons/musica.webp", label: "無題", volume: 0.1 },
-      { id: 11, musicFile: "/music/waterdisco.mp3", icon: "/icons/musica.webp", label: "water disco", volume: 0.1 },
-      { id: 12, musicFile: "/music/url.mp3", icon: "/icons/musica.webp", label: "url", volume: 0.1 },
-      { id: 13, musicFile: "/music/thirdeye.mp3", icon: "/icons/musica.webp", label: "third eye", volume: 0.1 },
+      { id: 1, musicFile: "/", icon: "/icons/off.png", label: "Mute", volume: 0 },
+      { id: 6, musicFile: "/music/sunburst.mp3", icon: "/icons/musica.png", label: "sunburst", volume: 0.1 },
+      { id: 7, musicFile: "/music/euphoria.mp3", icon: "/icons/musica.png", label: "euphoria", volume: 0.1 },
+      { id: 8, musicFile: "/music/波.mp3", icon: "/icons/musica.png", label: "波", volume: 0.1 },
+      { id: 9, musicFile: "/music/zetta.mp3", icon: "/icons/musica.png", label: "zetta", volume: 0.1 },
+      { id: 10, musicFile: "/music/unknown.mp3", icon: "/icons/musica.png", label: "無題", volume: 0.1 },
+      { id: 11, musicFile: "/music/waterdisco.mp3", icon: "/icons/musica.png", label: "water disco", volume: 0.1 },
+      { id: 12, musicFile: "/music/url.mp3", icon: "/icons/musica.png", label: "url", volume: 0.1 },
+      { id: 13, musicFile: "/music/thirdeye.mp3", icon: "/icons/musica.png", label: "third eye", volume: 0.1 },
     ],
     []
   );
 
   const themeArray = useMemo(
     () => [
-      { id: 1, label: "Default", icon: "/icons/pallette.webp", hue: 0 },
-      { id: 2, label: "Elixir", icon: "/icons/pallette.webp", hue: 70 },
-      { id: 3, label: "Cool Breeze", icon: "/icons/pallette.webp", hue: 50 },
-      { id: 4, label: "Eco", icon: "/icons/pallette.webp", hue: 320 },
-      { id: 5, label: "Mystic", icon: "/icons/pallette.webp", hue: 85 },
-      { id: 6, label: "Autumn", icon: "/icons/pallette.webp", hue: 170 },
+      { id: 1, label: "Default", icon: "/icons/pallette.png", hue: 0 },
+      { id: 2, label: "Elixir", icon: "/icons/pallette.png", hue: 70 },
+      { id: 3, label: "Cool Breeze", icon: "/icons/pallette.png", hue: 50 },
+      { id: 4, label: "Eco", icon: "/icons/pallette.png", hue: 320 },
+      { id: 5, label: "Mystic", icon: "/icons/pallette.png", hue: 85 },
+      { id: 6, label: "Autumn", icon: "/icons/pallette.png", hue: 170 },
     ],
     []
   );
@@ -202,7 +202,7 @@ export default function Main({ children, type = "default" }) {
                 }}
               >
                 <span>Enter The Promised Future</span>
-                <img src="icons/forward.webp" className="iconGo" alt="" />
+                <img src="icons/forward.png" className="iconGo" alt="" />
               </div>
             </div>
           </div>
@@ -216,7 +216,7 @@ export default function Main({ children, type = "default" }) {
             <div className="side-bar">
               <div className="store-icon-container">
                 <div className="store-icon">
-                  <img src="/icons/globe.webp"></img>
+                  <img src="/icons/globe.png"></img>
                 </div>
               </div>
 
@@ -224,16 +224,16 @@ export default function Main({ children, type = "default" }) {
               <div className="side-divider"></div>
               <div className="button-container">
                 <Link className="skeuButton" to={"/"}>
-                  <img className="icon" src="/icons/login.webp" />
+                  <img className="icon" src="/icons/login.png" />
                   <div className="skeuButtonBody">Home</div>
                 </Link>
                 <a className="skeuButton" href="https://www.craftedbyarjun.com/" target="_blank" rel="noopener noreferrer">
-                  <img className="icon" src="/icons/profile.webp" />
+                  <img className="icon" src="/icons/profile.png" />
                   <div className="skeuButtonBody">My Portfolio</div>
                 </a>
                 <a className="skeuButton" href="https://www.instagram.com/xpromised_futurex/" target="_blank" rel="noopener noreferrer">
-                  <img className="icon" src="/icons/instagram.webp" />
-                  <div className="skeuButtonBody">Aero Insta</div>
+                  <img className="icon" src="/icons/instagram.png" />
+                  <div className="skeuButtonBody">Social Media</div>
                 </a>
                 <div
                   className="skeuButton"
@@ -251,7 +251,7 @@ export default function Main({ children, type = "default" }) {
                     }
                   }}
                 >
-                  <img className="icon" src="/icons/cartIcon.webp" />
+                  <img className="icon" src="/icons/cartIcon.png" />
                   <div className="skeuButtonBody">Shop</div>
                 </div>
               </div>
@@ -275,7 +275,7 @@ export default function Main({ children, type = "default" }) {
                     }
                   }}
                 >
-                  <img className="icon" style={{ width: "3.3rem" }} src="/icons/information.webp" />
+                  <img className="icon" style={{ width: "3.7rem" }} src="/icons/information.png" />
                 </div>
                 <div
                   className="button"
@@ -287,7 +287,7 @@ export default function Main({ children, type = "default" }) {
                     }
                   }}
                 >
-                  <img className="icon" style={{ width: "3.6rem" }} src="/icons/musica.webp" />
+                  <img className="icon" style={{ width: "3.7rem" }} src="/icons/musica.png" />
                 </div>
                 <div
                   className="button"
@@ -299,7 +299,7 @@ export default function Main({ children, type = "default" }) {
                     }
                   }}
                 >
-                  <img className="icon" src="/icons/pallette.webp" style={{ width: "3.5rem" }} />
+                  <img className="icon" src="/icons/pallette.png" style={{ width: "3.8rem" }} />
                 </div>
 
                 <div
@@ -312,7 +312,7 @@ export default function Main({ children, type = "default" }) {
                     }
                   }}
                 >
-                  <img className="icon" style={{ width: "3.7rem" }} src="/icons/wallpaper.webp" />
+                  <img className="icon" style={{ width: "3.7rem" }} src="/icons/wallpaper.png" />
                 </div>
               </div>
               <div className="side-divider"></div>
@@ -379,7 +379,7 @@ export default function Main({ children, type = "default" }) {
                 }
               }}
             >
-              <img src={"icons/cartIcon.webp"} className="shop-modal" />
+              <img src={"icons/cartIcon.png"} className="shop-modal" />
             </div>
             <div className="dropdown-wrapper">
               <div className="dropdown" onClick={() => setOpen(!open)}>

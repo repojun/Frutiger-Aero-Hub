@@ -4,7 +4,7 @@ import { SoundPlayer } from "../../../assets/components/SoundPlayer/SoundPlayer"
 import { Helmet } from "react-helmet-async";
 
 export default function Home() {
-  const [currentImage, setCurrentImage] = useState("/aero-images/bordered2.webp");
+  const [currentImage, setCurrentImage] = useState("/aero-images/bordered2.png");
   const [fade, setFade] = useState(true);
   const [speech, setSpeech] = useState(false);
   const [teddy, setTeddy] = useState(false);
@@ -14,7 +14,7 @@ export default function Home() {
       setFade(false);
 
       setTimeout(() => {
-        setCurrentImage("/aero-images/teddy_guide.webp");
+        setCurrentImage("/aero-images/teddy_guide.png");
         setFade(true);
         setTeddy(true);
       }, 500);
@@ -90,7 +90,7 @@ export default function Home() {
               <div className={speech ? "speech-bubble fade-in" : "speech-bubble"}>i'm teddy! i can guide you through this page.</div>
             </div>
 
-            <img src="/aero-images/bordered.webp" className="mascot-overlay" />
+            <img src="/aero-images/bordered.png" className="mascot-overlay" />
             <img
               src={currentImage}
               className={fade ? "mascot-bordered-image" : "mascot-bordered-image fade-out"}
@@ -122,15 +122,15 @@ export default function Home() {
 
       <nav className="button-grid">
         <a className="large-button" href="https://github.com/repojun/Frutiger-Aero-Hub" target="_blank" rel="noopener noreferrer">
-          <img src="/icons/github.webp" className="icon" alt="" />
+          <img src="/icons/github.png" className="icon" alt="" />
           <div className="text">
-            <div>Github Repo</div>
+            <div>PromisedHub Repo</div>
             <div className="metric">Please Favourite It!</div>
           </div>
         </a>
         <a className="large-button" href="https://www.craftedbyarjun.com/" target="_blank" rel="noopener noreferrer">
           <img
-            src="/icons/user.webp"
+            src="/icons/user.png"
             className="icon"
             alt=""
             style={{
@@ -145,27 +145,26 @@ export default function Home() {
           </div>
         </a>
         <div className="large-button disable">
-          <img src="/icons/cartIcon.webp" className="icon" alt="" />
+          <img src="/icons/cartIcon.png" className="icon" alt="" />
           <div className="text">
             <div>Frutiger Shop</div>
             <div className="metric">Coming Soon!</div>
           </div>
         </div>
         <a className="large-button" href="https://www.reddit.com/r/FrutigerAero/" target="_blank" rel="noopener noreferrer">
-          <img src="/icons/aeroorbNakedAsf.webp" className="icon" alt="" />
+          <img src="/icons/aeroorbNakedAsf.png" className="icon" alt="" />
           <div className="text">
-            <div>r/FrutigerAero Subreddit</div>
+            <div>r/FrutigerAero Blobeddit</div>
             <div className="metric">100k+ Members</div>
           </div>
         </a>
         <a className="large-button" href="https://frutigeraeroarchive.org/" target="_blank" rel="noopener noreferrer">
           <img
-            src="/icons/frutigerAeroArchive.webp"
+            src="/icons/frutigerAeroArchive.png"
             className="icon"
             alt=""
             style={{
-              width: "3rem",
-              paddingRight: "1rem",
+              width: "3.5rem",
               paddingLeft: ".75rem",
             }}
           />
@@ -176,7 +175,7 @@ export default function Home() {
         </a>
         <a className="large-button" href="https://www.craftedbyarjun.com/home" target="_blank" rel="noopener noreferrer">
           <img
-            src="/icons/login.webp"
+            src="/icons/login.png"
             className="icon"
             alt=""
             style={{
@@ -186,7 +185,7 @@ export default function Home() {
             }}
           />
           <div className="text">
-            <div>Aero Google Search</div>
+            <div>Aero Browser Search</div>
             <div className="metric">A cool aero browser</div>
           </div>
         </a>
