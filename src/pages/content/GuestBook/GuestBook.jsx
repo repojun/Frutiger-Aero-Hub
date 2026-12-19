@@ -238,7 +238,7 @@ export default function GuestBook() {
               <div className="guest-input-container">
                 <input
                   className={sent ? "text-input disabled" : "text-input"}
-                  placeholder="How did you find this website? (e.g Reddit, Google Searching, A friend)"
+                  placeholder="How did you find this website? (e.g Reddit, Google Searching, A friend) (IF ITS PINTEREST PLS LEAVE A LINK LOL)"
                   name="referral_source"
                   value={referral_source}
                   onChange={(e) => setreferral_source(e.target.value)}
