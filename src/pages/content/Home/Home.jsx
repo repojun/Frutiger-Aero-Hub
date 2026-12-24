@@ -103,7 +103,12 @@ export default function Home() {
           </figure>
         </div>
 
-        <p className="mobile-warning">PSSST hey mobile user! This site is much better on PC and is intended to be used on PC! I did spend a long time making it work on mobile though so dont worry {"<3"}, but if you get the chance check it out on ur laptop or sumn</p>
+        <p className="mobile-warning">
+          <i>
+            <b>PSSST hey mobile user!!!</b> This site works well on mobile, although it was made with PC in mind and is intended to be used on PC! I did spend a long time making it work on mobile though so dont worry {"<3"}, but if you get the chance check it out on ur laptop or
+            sumn
+          </i>
+        </p>
 
         <p>
           <span className="welcome-span">Welcome to the Frutiger Aero Hub™! </span> This is a website dedicated to the Frutiger Aero aesthetic and its fans & creators, it contains collections of mini apps to use, resources & archives which you can view in the{" "}
