@@ -109,16 +109,15 @@ export default function Home() {
             sumn
           </i>
         </p>
-
         <p>
-          <span className="welcome-span">Welcome to the Frutiger Aero Hub™! </span> This is a website dedicated to the Frutiger Aero aesthetic and its fans & creators, it contains collections of mini apps to use, resources & archives which you can view in the{" "}
-          <span className="tab-span">Tabs</span> above. It will also act as a hub for other users to share their own Frutiger Aero projects. Teddy the Aero mascot will guide you through the page {"<3"}
+        <span className="welcome-span">MERRY CHRISTMAS!! Welcome to the Frutiger Aero Hub™! </span> This is a website dedicated to the Frutiger Aero aesthetic and its fans & creators, it contains collections of mini apps to use, resources & archives which you can view in the{" "}
+          <span className="tab-span">Tabs</span> above. It will also act as a hub for other users to share their own Frutiger Aero projects. Teddy the Aero mascot will guide you through the page
         </p>
 
         <p>The site has been developed with my custom design style with plenty of fun features and easter eggs (you can view some on the side bar buttons). It's going to act as my final tribute to the aesthetic and my FA inspired design style.</p>
 
         <p>
-          I plan to iteratively add more resources and tabs overtime, so please contact us at our temporary email (thefrutigeraerohub@gmail.com) if you have any suggestions or pieces of media to share!{" "}
+          We are always updating the site so please contact us (thefrutigeraerohub@gmail.com) if you have any suggestions or pieces of media to share!{" "}
           <span className="rainbow-span">NEW PAGES COMING SOON! Email me suggestions!</span>
         </p>
       </main>

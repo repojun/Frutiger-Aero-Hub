@@ -2,6 +2,7 @@ import "./App.css";
 import { Routes, Route, useLocation } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import { ToastContainer, toast, Slide, Zoom, Flip, Bounce } from "react-toastify";
+import Snowfall from "react-snowfall";
 
 import Main from "./pages/main/Main";
 
@@ -48,6 +49,8 @@ function App() {
       <ToastContainer position="bottom-right" autoClose={5000} hideProgressBar={false} newestOnTop={false} closeOnClick={false} rtl={false} pauseOnFocusLoss draggable pauseOnHover theme="light" transition={Flip} />
 
       <Main>
+        <Snowfall />
+
         <AnimatePresence mode="wait">
           <Routes location={location} key={location.pathname}>
             <Route
