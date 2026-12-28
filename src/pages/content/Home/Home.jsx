@@ -118,7 +118,7 @@ export default function Home() {
 
         <p>
           We are always updating the site so please contact us (thefrutigeraerohub@gmail.com) if you have any suggestions or pieces of media to share!{" "}
-          <span className="rainbow-span">NEW PAGES COMING SOON! Email me suggestions!</span>
+          <span className="rainbow-span">NEW UPDATES COMING SOON! Email me suggestions!</span>
         </p>
       </main>
 
