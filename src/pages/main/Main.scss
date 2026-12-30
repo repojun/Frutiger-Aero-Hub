@@ -537,7 +537,7 @@ body {
     position: absolute;
     column-gap: 0.5rem;
     // this is bad, dont do this, but i cant figure out how to get it to stay in that position when the tabs change :(...
-    margin-left: 64rem;
+    margin-left: 62rem;
   }
 
   @media (max-width: 768px) {
@@ -816,6 +816,28 @@ body {
 
   100% {
     transform: translateX(0px) translateY(300px);
+  }
+}
+.new-tab {
+  animation: rainbowShadowTab 6s linear infinite;
+}
+
+@keyframes rainbowShadowTab {
+  0%,
+  100% {
+    text-shadow: 0 0 5px red, 0 0 10px red;
+  }
+  20% {
+    text-shadow: 0 0 5px orange, 0 0 10px orange;
+  }
+  40% {
+    text-shadow: 0 0 5px yellow, 0 0 10px yellow;
+  }
+  60% {
+    text-shadow: 0 0 5px lime, 0 0 10px lime;
+  }
+  80% {
+    text-shadow: 0 0 5px cyan, 0 0 10px cyan;
   }
 }
 

@@ -18,6 +18,8 @@ import Apps from "./pages/content/Apps/Apps";
 import Project from "./pages/content/Project/Project";
 import MiniApp from "./pages/content/MiniApp/MiniApp";
 import PrivacyPolicy from "./pages/content/Privacy/Privacy";
+import Zen from "./pages/content/Zen/Zen";
+import Updates from "./pages/content/Updates/Updates";
 
 const PageFade = ({ children }) => (
   <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }} style={{ position: "relative" }}>
@@ -114,6 +116,22 @@ function App() {
               element={
                 <PageFade>
                   <Apps />
+                </PageFade>
+              }
+            />
+            <Route
+              path="/zen"
+              element={
+                <PageFade>
+                  <Zen />
+                </PageFade>
+              }
+            />
+            <Route
+              path="/updates"
+              element={
+                <PageFade>
+                  <Updates />
                 </PageFade>
               }
             />

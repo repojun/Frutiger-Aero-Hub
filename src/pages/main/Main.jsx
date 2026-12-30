@@ -42,6 +42,8 @@ export default function Main({ children, type = "default" }) {
   // tabs to handle the link changes, can see further in app.jsx, better for SEO
   const tabs = [
     { name: "Home", path: "/", icon: "/icons/globe.webp" },
+    { name: "Updates", path: "/updates", icon: "/icons/mail.webp", new: true },
+    { name: "Zen", path: "/zen", icon: "/icons/hotHeart.webp", new: true },
     { name: "About", path: "/about", icon: "/icons/information.webp" },
     { name: "Resources", path: "/resources", icon: "/icons/globe2.webp" },
     { name: "Discover", path: "/discover", icon: "/icons/search.webp" },
@@ -334,7 +336,7 @@ export default function Main({ children, type = "default" }) {
                   className={"tab" + (location.pathname === tab.path ? " active" : "")}
                 >
                   <img className="icon" src={tab.icon} />
-                  <div>{tab.name}</div>
+                  <div className={tab.new ? "new-tab" : ""}>{tab.name}</div>
                 </Link>
               ))}
               <div className="tab-group">
@@ -359,6 +361,14 @@ export default function Main({ children, type = "default" }) {
                   }}
                 >
                   <img className="icon" src="/icons/forward.png" />
+                </div>
+                <div
+                  className="tab-arrow"
+                  onClick={() => {
+                    console.log("open modal");
+                  }}
+                >
+                  <img className="icon" src="/icons/globe.png" />
                 </div>
               </div>
             </div>
