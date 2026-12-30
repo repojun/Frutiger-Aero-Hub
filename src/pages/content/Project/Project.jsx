@@ -4,18 +4,22 @@ import { SoundPlayer } from "../../../assets/components/SoundPlayer/SoundPlayer"
 import ReactMarkdown from "react-markdown";
 import { projects } from "../../../assets/components/Content/Projects";
 import { Helmet } from "react-helmet-async";
+import { useEffect } from "react";
 
 export default function Project() {
   const { slug } = useParams();
   const location = useLocation();
 
   const project = projects.find((p) => p.slug === slug);
-
+  useEffect(() => {
+    console.log("Slug:", slug);
+    console.log("Project:", project);
+    console.log("Title:", document.title);
+  }, []);
   return (
     <>
       <Helmet>
-        <title>{project.name} | Frutiger Aero Hub</title>
-
+        <title>{`${project.name} | Frutiger Aero Hub`}</title>
         <meta name="description" content={`${project.name} is a featured project in the Frutiger Aero Hub, showcasing Frutiger Aero inspired UI design, aesthetics, and creative digital work.`} />
 
         <link rel="canonical" href={`https://frutiger-aero.online/project/${project.slug}`} />

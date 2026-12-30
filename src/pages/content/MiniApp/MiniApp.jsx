@@ -14,8 +14,7 @@ export default function MiniApp() {
   return (
     <>
       <Helmet>
-        <title>{miniApp.name} | Frutiger Aero Mini Apps</title>
-
+        <title>{`${miniApp.name} | Frutiger Aero Mini Apps`}</title>
         <meta name="description" content={`${miniApp.name} is a Frutiger Aero inspired mini app experience embedded inside the Frutiger Aero Hub.`} />
 
         <link rel="canonical" href={`https://frutiger-aero.online/apps/${miniApp.slug}`} />
